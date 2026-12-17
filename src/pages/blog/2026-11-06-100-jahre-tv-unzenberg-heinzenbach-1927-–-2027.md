@@ -2,7 +2,7 @@
 templateKey: blog-post
 title: 100 Jahre TV Unzenberg/Heinzenbach 1927 – 2027
 startdate: 2027-05-26T10:56:59.083Z
-publishdate: 2026-11-06T11:56:59.100Z
+publishdate: 2026-12-17T09:57:38.445Z
 unpublishdate: 2026-11-06T11:56:59.122Z
 description: Vom 26. - 30. Mai 2027 sind die Jubiläumsfeierlichkeiten in
   Heinzenbach und Unzenberg geplant.
